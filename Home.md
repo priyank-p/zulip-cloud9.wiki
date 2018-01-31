@@ -4,7 +4,7 @@
 This section documents how to setup zulip dev environment on cloud9 workspace.
 If you don't have a cloud9 account signup [here](https://aws.amazon.com/cloud9/).
 
-* Create a Workspace.
+* Create a Workspace, select the blank template.
 * Resize the workspace to be 1GB of memory and 4GB of disk space. (This is under free limit)
 * Clone the zulip repo `git clone --config pull.rebase https://github.com/<your-username>/zulip.git`
 * Restart rabbitmq-server its broken of new workspace or in c9 in general `sudo service rabbitmq-server restart`.
