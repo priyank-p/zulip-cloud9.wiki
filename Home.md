@@ -15,7 +15,7 @@ If you don't have a cloud9 account signup [here](https://aws.amazon.com/cloud9/)
 Note: `npm i -g zulip-cloud9` does not work in zulip's virtual enviorment so the workaround is installing and manually symlink it using `npm ls`.
 
 ```bash
-cd .. # switch to workspace folder
+cd .. # switch to workspace folder if you are in zulip directory
 npm i zulip-cloud9
 npm ls
 ```
