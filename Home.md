@@ -26,3 +26,5 @@ git clone git@github.com:cPhost/zulip-cloud9
 cd zulip-cloud9
 npm ls
 ```
+
+Errors are documented in detail [here](../Errors)
