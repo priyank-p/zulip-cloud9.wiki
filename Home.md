@@ -17,6 +17,9 @@ Fix: `sudo service rabbitmq-server restart`
 #### memcached service not running
 
 ```
+subprocess.CalledProcessError: Command './scripts/setup/flush-memcached' returned non-zero exit status 1
+```
+Fix: `sudo service memcached start`
 
 #### postgresql service not running
 ```
@@ -32,13 +35,17 @@ Fix: `sudo service postgresql start`
 try to login. redis-server is not started, You need start the redis-server
 Fix: `sudo service redis-server restart`
 
+## Below are not error per say but it's worth knowing why they don't work
 
+#### website error `Django cannot connect to Tornado server (http://127.0.0.1:9993); try restarting`
 
+Tornado server is not running on port 9993, in cloud9 case you just changed the base_port and it
+messup up to tornado_port. To fix this just changed the proxy_port in run-dev.py file and not everything.
+It recommended to use the `zulip-dev start` to avoid such errors.
 
-
-
-
-
-
-
+#### Links redirect to localhost in webapp
+To fix this you need to export external host variable,
+`export EXTERNAL_HOST=$C9_HOSTNAME` should fix it
+although you should add it to `/srv/zulip-py3-venv/bin/activate` so you don't have
+to run it every time or just use `zulip-dev run`.
  
