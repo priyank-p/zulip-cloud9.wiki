@@ -2,7 +2,7 @@
 
 ## Setting up zulip dev enviorment
 This section documents how to setup zulip dev environment on cloud9 workspace.
-If you don't have a cloud9 account signup [here](https://aws.amazon.com/cloud9/).
+If you don't have a cloud9 account signup [here](https://aws.amazon.com/cloud9/) although new AWS cloud9 is not free.
 
 * Create a Workspace, select the blank template.
 * Resize the workspace to be 1GB of memory and 4GB of disk space. (This is under free limit)
