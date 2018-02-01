@@ -1,7 +1,8 @@
 # Welcome to the zulip-cloud9 wiki!
 
 ### This page if mainly for all the documentation of errors
-Note: that `zulip-dev start-services` of services if you don't know which services is causing problems.
+Note that `zulip-dev start-services` of services if you don't know which services is causing problems.
+All the errors are handled by `zulip-dev start` if you face and error open an issue.
 
 #### rabbitmq-server service failure
 While running `./tools/run-dev.py`
