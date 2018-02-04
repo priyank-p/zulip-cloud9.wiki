@@ -34,9 +34,10 @@ Fix: `sudo service postgresql start`
 
 `Error 111 connecting to 127.0.0.1:6379.` Connection refused. on website when
 try to login. redis-server is not started, You need start the redis-server
+
 Fix: `sudo service redis-server restart`
 
-## Below are not error per say but it's worth knowing why they don't work
+### Below are not error per say but it's worth knowing why they don't work
 
 #### website error `Django cannot connect to Tornado server (http://127.0.0.1:9993); try restarting`
 
@@ -45,8 +46,11 @@ messup up to tornado_port. To fix this just changed the proxy_port in run-dev.py
 It recommended to use the `zulip-dev start` to avoid such errors.
 
 #### Links redirect to localhost in webapp
-To fix this you need to export external host variable,
-`export EXTERNAL_HOST=$C9_HOSTNAME` should fix it
+To fix this you have two options:
+1) `export EXTERNAL_HOST=$C9_HOSTNAME` should fix it
 although you should add it to `/srv/zulip-py3-venv/bin/activate` so you don't have
-to run it every time or just use `zulip-dev run`.
- 
+to run it every time.
+
+2) Edit the `zproject/dev_settings.py` and add `<workspace-name>-<username>.c9users.io` to `EXTERNAL_HOST` and remove the `os.environ['EXTERNAL_HOST']`.
+
+Nonetheless you can use `zulip-dev start` avoid doing any of that above.
