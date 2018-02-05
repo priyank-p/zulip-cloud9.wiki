@@ -31,6 +31,5 @@ If in any case you need and https enabled realm you can have one.
 
 That is create and realm on top level of the domain which would be ssl enabled. You can still visit `https://<workspace-name>-<username>.c9users.io/devlogin/` manually to access dev login page.
 
-If in future you want to remove this realm reset your dev db by:
-* `./tools/setup/postgres-init-dev-db`
-* `./tools/do-destroy-rebuild-database`
+If in future you want to remove this realm reset your dev db by `./tools/provision --force`.
+Note that your realm might be removed if you run provision when required by pulling latest code from master since it reinitializes the data.  After all it's a dev environment.
